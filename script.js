@@ -19,7 +19,7 @@ fetch(`data/${folderName}/products.json`).then(res => res.json()).then(data => {
 
   //je vais chercher la section dans laquelle construire mes cartes
     let section = document.getElementById("productsContainer")
-
+  // Interpolations
   // Pour chacun des produits de mon tableau :
     products.forEach(product => {
   // Je construis le petit bout de template
@@ -31,14 +31,13 @@ fetch(`data/${folderName}/products.json`).then(res => res.json()).then(data => {
               </div>
             <div class="product-info">
               <p class="product-brand">Apple</p>
-  // Interpolations
-              <h3>${product.title}</h3>
+               <h3>${product.title}</h3>
               <p class="product-description">${product.description}</p>
               <div class="product-meta flex align-center space-between">
                 <span class="product-rating">${product.rating}</span>
                 <span class="product-stock">${product.stock}</span>
               </div>
-              <p class="product-price">${product.price}</p>
+              <p class="product-price">${product.price} €</p>
             </div>
           </a>
           <!-- Bouton des favoris -->
